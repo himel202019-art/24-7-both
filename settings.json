@@ -6,9 +6,9 @@
     "type": "offline"
   },
   "server": {
-    "ip": "naogaonmc2k.mcsh.gg",
+    "ip": "naogaonmc.minehut.gg ",
     "port": 25565,
-    "version": "1.20.1",
+    "version": "1.21.11",
     "try-creative": false
   },
   "position": {
